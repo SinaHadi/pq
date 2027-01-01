@@ -2,7 +2,7 @@
 
 ## رفتار این نسخه
 - نسخه Paqet ثابت `v1.0.0-alpha.21` است و نسخه جدیدتر خودکار انتخاب نمی‌شود.
-- باینری فقط از Release مخزن `SinaHadi/paqet-tunnel-custom` دریافت می‌شود.
+- باینری فقط از Release مخزن `SinaHadi/pq` دریافت می‌شود.
 - اسکریپت فقط از شاخه `main` همین مخزن به‌روزرسانی می‌شود.
 - KCP پیش‌فرض `normal` و پنجره‌های دو سمت 1024/1024 است.
 - PCAP sockbuf در هر دو سمت 1 MiB است؛ sysctl، بافرهای سیستم‌عامل، NIC ring/offload و qdisc خودکار تغییر نمی‌کنند.
@@ -12,7 +12,7 @@
 ## اقدام لازم در GitHub قبل از نصب
 صفحه مخزن فعلی عمومی است اما Releases آن خالی است. باید یک‌بار Release بسازی:
 
-1. در `SinaHadi/paqet-tunnel-custom` یک Release با tag دقیق `v1.0.0-alpha.21` بساز.
+1. در `SinaHadi/pq` یک Release با tag دقیق `v1.0.0-alpha.21` بساز.
 2. آرشیو رسمی Paqet نسخه alpha.21 را به همان Release اضافه کن. برای VPSهای x86_64/amd64 نام asset باید دقیقاً این باشد:
 
    `paqet-linux-amd64-v1.0.0-alpha.21.tar.gz`
@@ -28,13 +28,13 @@
 ## انتشار اسکریپت
 فایل `deploy-tunnel.sh` را در ریشه شاخه `main` مخزن قرار بده و Commit کن. مسیر raw مورد استفاده:
 
-`https://raw.githubusercontent.com/SinaHadi/paqet-tunnel-custom/main/deploy-tunnel.sh`
+`https://raw.githubusercontent.com/SinaHadi/pq/main/deploy-tunnel.sh`
 
 ## نصب
 پس از ثبت فایل و ساخت Release:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/SinaHadi/paqet-tunnel-custom/main/deploy-tunnel.sh -o deploy-tunnel.sh
+curl -fsSL https://raw.githubusercontent.com/SinaHadi/pq/main/deploy-tunnel.sh -o deploy-tunnel.sh
 chmod 700 deploy-tunnel.sh
 sudo ./deploy-tunnel.sh
 ```
