@@ -20,7 +20,7 @@ NC='\033[0m' # No Color
 
 # Release/source policy: both deployment script and Paqet core are served only
 # from this repository. Publish the alpha.21 assets under the matching GitHub release.
-GITHUB_REPO="SinaHadi/paqet-tunnel-custom"
+GITHUB_REPO="SinaHadi/pq"
 PAQET_VERSION="v1.0.0-alpha.21"
 SCRIPT_BRANCH="main"
 SCRIPT_ASSET="deploy-tunnel.sh"
