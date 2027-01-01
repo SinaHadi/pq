@@ -639,9 +639,9 @@ download_paqet_binary() {
     if ! tar -xzf "$archive_path" -C "$extract_dir"; then
         print_error "Downloaded archive is invalid"; rm -rf "$temp_dir"; return 1
     fi
-    binary_path="$extract_dir/paqet"
+        binary_path="$extract_dir/paqet"
     if [ ! -f "$binary_path" ]; then
-        binary_path=$(find "$extract_dir" -type f -name 'paqet' -print -quit 2>/dev/null)
+        binary_path=$(find "$extract_dir" -type f \( -name 'paqet' -o -name 'paqet_linux_amd64' \) -print -quit 2>/dev/null)
     fi
     if [ -z "$binary_path" ] || [ ! -f "$binary_path" ]; then
         print_error "The release archive does not contain a file named paqet"
